@@ -1790,6 +1790,7 @@ p + p {
   .hero-badge {
     left: 10px;
     bottom: 20px;
+   display: none;
   }
 
   .hero--page h1 {
